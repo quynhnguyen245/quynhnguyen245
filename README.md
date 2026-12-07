@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Quynh Nguyen 👋
 
-<!--
-**quynhnguyen245/quynhnguyen245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Supply Chain Management | Data Analytics | Customer Satisfaction | Logistics
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Master's student in Supply Chain Management at the C.T. Bauer College of Business, University of Houston, with professional experience in customs compliance, logistics coordination, inventory management, and customer service. 
+
+I am interested in combining my supply chain expertise with data analytics and machine learning to improve efficiency, support data-driven decision-making, and ultimately enhance customer relationships. 
+
+## Education
+
+**University of Houston | C.T. Bauer College of Business**
+
+- Master of Science in Supply Chain Management
+  - Expected Graduation: December 2027
+- Bachelor of Business Administration in Supply Chain Management
+  - Graduated in December 2024
+  - Summa Cum Laude | GPA: 3.98/4.00
+
+## Professional Experience
+
+**Sanhua International Inc.**
+
+- Import/Export Coordinator
+- Logistics Customer Service Representative
+- Logistics Customer Service Representative Intern
+
+### Professional Highlights
+
+- Achieved 99%+ on-time customs clearance across 300+ monthly shipments.
+- Maintained 99%+ import/export documentation accuracy.
+- Managed 100+ customer orders weekly through ERP systems.
+- Monitored inventory levels and demand forecasts to support efficient logistics operations.
+
+## Technical Skills
+
+| Data Analytics | R, RStudio, R Markdown, Excel |
+| Data Visualization | Power BI, ggplot2 |
+| Machine Learning | Regression, Decision Tree, Random Forest, KNN, K-Means, Association Rules |
+| ERP & Business Systems | SAP Ariba, Oracle, INFOR, LeanDNA, OA |
+| Supply Chain | Logistics, Inventory Management, Strategic Sourcing, Customs Compliance |
+| Languages | English, Vietnamese |
+
+## Data Mining & Machine Learning Portfolio
+
+| Wholesale Customer Segmentation | K-Means Clustering |
+| Online Retail Market Basket Analysis | Association Rules |
+
+## Areas of Interest
+
+- Supply Chain Analytics
+- Demand Forecasting
+- Inventory Optimization
+- Predictive Analytics
+- Continuous Improvement
+- Customer Relationship
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/vu-phuong-quynh-nguyen/)
+
+---
+
+Thank you for visiting my portfolio!
