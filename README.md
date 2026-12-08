@@ -44,8 +44,18 @@ I am interested in combining my supply chain expertise with data analytics and m
 
 ## Data Mining & Machine Learning Portfolio
 
-| Wholesale Customer Segmentation | K-Means Clustering |
-| Online Retail Market Basket Analysis | Association Rules |
+### 1. [Wholesale Customer Segmentation](https://github.com/quynhnguyen245/Wholesale-Customer-Segmentation)
+
+- **Algorithm:** K-Means Clustering
+- **Tools:** R, RStudio, ggplot2
+- **Objective:** Identify customer segments based on purchasing behavior to support inventory planning and targeted marketing strategies.
+
+### 2. [Online Retail Market Basket Analysis](https://github.com/quynhnguyen245/Online-Retail-Market-Basket-Analysis)
+
+- **Algorithm:** Association Rule Mining (Apriori)
+- **Tools:** R, RStudio, arules, ggplot2
+- **Objective:** Identify product purchasing patterns to support product bundling, cross-selling, and inventory optimization.
+
 
 ## Areas of Interest
 
